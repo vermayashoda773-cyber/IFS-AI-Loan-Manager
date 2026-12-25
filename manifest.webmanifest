@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "IFS AI Loan Manager",
+  "short_name": "IFS Loan Manager",
+  "description": "India Financial Services loan management demo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f6fb",
+  "theme_color": "#123d66",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
